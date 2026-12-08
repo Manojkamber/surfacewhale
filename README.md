@@ -10,13 +10,18 @@ Double-tap ⌘ (Mac) or Ctrl (Windows) while your AI tool is open. Unspin checks
 
 Unspin only highlights and explains. It never changes the answer.
 
+Checks run **on your own computer** with a small AI model (2.5 GB, downloaded once). No account, no API key,
+and the chat never leaves your computer.
+
 ## Download
 
 Get the latest version from [Releases](../../releases/latest):
 
-- **Mac with Apple Silicon (M1 or newer):** `Unspin-0.1.0-mac-apple-silicon.dmg`
-- **Mac with Intel:** `Unspin-0.1.0-mac-intel.dmg`
-- **Windows 10 or 11:** `Unspin-Setup-0.1.0-windows.exe`
+- **Mac with Apple Silicon (M1 or newer):** `Unspin-mac-apple-silicon.dmg`
+- **Mac with Intel:** `Unspin-mac-intel.dmg`
+- **Windows 10 or 11 (64-bit):** `Unspin-Setup-windows.exe`
+
+8 GB of memory or more is recommended. A check takes about 15 to 35 seconds.
 
 ## First open
 
